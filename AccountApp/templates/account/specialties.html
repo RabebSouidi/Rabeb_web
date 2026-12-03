@@ -11,7 +11,7 @@
         {% if specialties %}
             <ul>
                 {% for specialty in specialties %}
-                    <li>{{ specialty.name }}</li>
+                    <li><a href="{% url 'specialty_detail' specialty.pk %}">{{ specialty.name }}</a></li>
                 {% endfor %}
             </ul>
         {% else %}

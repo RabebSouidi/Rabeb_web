@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ specialty.name }}</title>
+</head>
+<body>
+    <main>
+        <p><a href="{% url 'specialties' %}">Retour aux spécialités</a></p>
+        <h1>{{ specialty.name }}</h1>
+        <dl>
+            <dt>Date de création</dt>
+            <dd>{{ specialty.created_at|date:"d/m/Y H:i" }}</dd>
+            <dt>Dernière modification</dt>
+            <dd>{{ specialty.updated_at|date:"d/m/Y H:i" }}</dd>
+        </dl>
+    </main>
+</body>
+</html>
